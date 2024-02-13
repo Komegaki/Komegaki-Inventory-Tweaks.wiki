@@ -4,6 +4,6 @@
 
 ### Alteration Scrolls
 
-> * TYPE : KIT_Scroll_Class
+-* TYPE : KIT_Scroll_Class
 
   * Test
