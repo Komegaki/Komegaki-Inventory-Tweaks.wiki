@@ -1,1 +1,1 @@
-# TEST
+# Komegaki's Inventory Tweaks - Keyword Reference
