@@ -35,132 +35,132 @@
     * `Usage : Swim Speed Enhancing Scrolls`
 
   * `KIT_Scroll_EnhanceWeight`
-    * `Usage :` Carry Weight Enhancing Scrolls
+    * `Usage : Carry Weight Enhancing Scrolls`
 
   * `KIT_Scroll_FireResist`
-    * `Usage :` Fire Resist Enhancing Scrolls
+    * `Usage : Fire Resist Enhancing Scrolls`
 
   * `KIT_Scroll_FireWeaken`
-    * `Usage :` Scrolls That Reduce Targets Resistance To Fire
+    * `Usage : Scrolls That Reduce Targets Resistance To Fire`
 
   * `KIT_Scroll_FrostResist`
-    * `Usage :` Frost Resist Enhancing Scrolls
+    * `Usage : Frost Resist Enhancing Scrolls`
 
   * `KIT_Scroll_FrostWeaken`
-    * `Usage :` Scrolls That Reduce Targets Resistance To Frost
+    * `Usage : Scrolls That Reduce Targets Resistance To Frost`
 
   * `KIT_Scroll_Magelight`
-    * `Usage :` Light Creating Scrolls
+    * `Usage : Light Creating Scrolls`
 
   * `KIT_Scroll_PoisonResist`
-    * `Usage :` Poison Resist Enhancing Scrolls
+    * `Usage : Poison Resist Enhancing Scrolls`
 
   * `KIT_Scroll_PoisonWeaken`
-    * `Usage :` Scrolls That Reduce Targets Resistance To Poison
+    * `Usage : Scrolls That Reduce Targets Resistance To Poison`
 
   * `KIT_Scroll_ShockResist`
-    * `Usage :` Shock Resist Enhancing Scrolls
+    * `Usage : Shock Resist Enhancing Scrolls`
 
   * `KIT_Scroll_ShockWeaken`
-    * `Usage :` Scrolls That Reduce Targets Resistance To Shock
+    * `Usage : Scrolls That Reduce Targets Resistance To Shock`
 
   * `KIT_Scroll_ReduceArmor`
-    * `Usage :` Scrolls That Reduce Targets Armor Rating
+    * `Usage : Scrolls That Reduce Targets Armor Rating`
 
   * `KIT_Scroll_ReduceDamage`
-    * `Usage :` Scrolls That Reduce The Targets Output Damage
+    * `Usage : Scrolls That Reduce The Targets Output Damage`
 
   * `KIT_Scroll_ReduceSpeed`
-    * `Usage :` Scrolls That Reduce The Targets Walk/Run Speed
+    * `Usage : Scrolls That Reduce The Targets Walk/Run Speed`
 
   * `KIT_Scroll_SacrificeBlood`
-    * `Usage :` Scrolls That Convert Health Into Something Else
+    * `Usage : Scrolls That Convert Health Into Something Else`
 
   * `KIT_Scroll_OpenLock`
-    * `Usage :` Scrolls That Open Locks
+    * `Usage : Scrolls That Open Locks`
 
   * `KIT_Scroll_ParalyzeAlt`
-    * `Usage :` Alteration Scrolls That Paralyze The Target
+    * `Usage : Alteration Scrolls That Paralyze The Target`
 
   * ~~`KIT_Scroll_Telekinesis`~~**UNUSED**
-    * `Usage :` None
+    * `Usage : None`
 
   * ~~`KIT_Scroll_Transmute`~~**UNUSED**
-    * `Usage :` None
+    * `Usage : None`
 
   * `KIT_Scroll_Waterbreathe`
-    * `Usage :` Scrolls That Enable Waterbreathing
+    * `Usage : Scrolls That Enable Waterbreathing`
 
   * `KIT_Scroll_Waterwalk`
-    * `Usage :` Scrolls That Enable Waterwalking
+    * `Usage : Scrolls That Enable Waterwalking`
 
 ### Conjuration Scrolls
 
   * `KIT_Scroll_Banish`
-    * `Usage :` Scrolls That Banish Enemy Daedra
+    * `Usage : Scrolls That Banish Enemy Daedra`
 
   * `KIT_Scroll_BoundWeapon`
-    * `Usage :` Scrolls That Summon Bound Weapons
+    * `Usage : Scrolls That Summon Bound Weapons`
 
   * `KIT_Scroll_ControlDaedra`
-    * `Usage :` Scrolls That Control Enemy Daedra
+    * `Usage : Scrolls That Control Enemy Daedra`
 
   * `KIT_Scroll_HealDaedra`
-    * `Usage :` Scrolls That Heal Friendly Summons
+    * `Usage : Scrolls That Heal Friendly Summons`
 
   * `KIT_Scroll_Reanimate`
-    * `Usage :` Scrolls That Reanimate Dead NPC's
+    * `Usage : Scrolls That Reanimate Dead NPC's`
 
   * `KIT_Scroll_SoulTrap`
-    * `Usage :` Scrolls That Soul Trap
+    * `Usage : Scrolls That Soul Trap`
 
   * `KIT_Scroll_SummonAncestor`
-    * `Usage :` Scrolls That Summon Solstheim-Type Familiars
+    * `Usage : Scrolls That Summon Solstheim-Type Familiars`
 
   * `KIT_Scroll_SummonArtificer`
-    * `Usage :` Scrolls That Summon Constructs
+    * `Usage : Scrolls That Summon Constructs`
 
   * `KIT_Scroll_SummonAsh`
-    * `Usage :` Scrolls That Summon Ash-Type Familiars
+    * `Usage : Scrolls That Summon Ash-Type Familiars`
 
   * `KIT_Scroll_SummonCreature`
-    * `Usage :` Scrolls That Summon Creatures
+    * `Usage : Scrolls That Summon Creatures`
 
   * `KIT_Scroll_SummonDaedra`
-    * `Usage :` Scrolls That Summon Daedra
+    * `Usage : Scrolls That Summon Daedra`
 
   * `KIT_Scroll_SummonDruid`
-    * `Usage :` Scrolls That Summon Druids
+    * `Usage : Scrolls That Summon Druids`
 
   * `KIT_Scroll_SummonEldritch`
-    * `Usage :` Scrolls That Summon Eldritch Entities
+    * `Usage : Scrolls That Summon Eldritch Entities`
 
  * `KIT_Scroll_SummonFire`
-    * `Usage :` Scrolls That Summon Fire-Type Daedra
+    * `Usage : Scrolls That Summon Fire-Type Daedra`
 
   * `KIT_Scroll_SummonFrost`
-    * `Usage :` Scrolls That Summon Frost-Type Daedra
+    * `Usage : Scrolls That Summon Frost-Type Daedra`
 
   * `KIT_Scroll_SummonGhost`
-    * `Usage :` Scrolls That Summon Ghosts
+    * `Usage : Scrolls That Summon Ghosts`
 
   * `KIT_Scroll_SummonShock`
-    * `Usage :` Scrolls That Summon Shock-Type Daedra
+    * `Usage : Scrolls That Summon Shock-Type Daedra`
 
   * `KIT_Scroll_SummonSpirit`
-    * `Usage :` Scrolls That Summon Spirits
+    * `Usage : Scrolls That Summon Spirits`
 
   * `KIT_Scroll_SummonUndead`
-    * `Usage :` Scrolls That Summon The Undead
+    * `Usage : Scrolls That Summon The Undead`
 
   * `KIT_Scroll_SummonVampiric`
-    * `Usage :` Scrolls That Summon Vampiric-Type Entities
+    * `Usage : Scrolls That Summon Vampiric-Type Entities`
 
   * `KIT_Scroll_SummonWind`
-    * `Usage :` Scrolls That Summon Wind-Type Daedra
+    * `Usage : Scrolls That Summon Wind-Type Daedra`
 
   * `KIT_Scroll_Teleport`
-    * `Usage :` Scrolls That Teleport
+    * `Usage : Scrolls That Teleport`
 
 ### Destruction Scrolls
 
