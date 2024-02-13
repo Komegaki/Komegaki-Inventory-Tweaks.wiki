@@ -495,160 +495,112 @@
   * `KIT_MagicTeleport`
     * `Usage : Spells That Enable Teleporting`
 
-  * `Template`
-    * `Usage : 
-
-  * `Template`
-    * `Usage : 
-
-  * `Template`
-    * `Usage : 
-
-  * `Template`
-    * `Usage : 
-
-  * `Template`
-    * `Usage : 
-
-  * `Template`
-    * `Usage : 
-
-  * `Template`
-    * `Usage : 
-
-  * `Template`
-    * `Usage : 
-
-  * `Template`
-    * `Usage :
-
-  * `Template`
-    * `Usage : 
-
-  * `Template`
-    * `Usage : 
-
-  * `Template`
-    * `Usage : 
-
-  * `Template`
-    * `Usage : 
-
-  * `Template`
-    * `Usage : 
-
-  * `Template`
-    * `Usage : 
-
-  * `Template`
-    * `Usage : 
-
-  * `Template`
-    * `Usage : 
-
-  * `Template`
-    * `Usage : 
-
-  * `Template`
-    * `Usage : 
-
-  * `Template`
-    * `Usage : 
-
-  * `Template`
-    * `Usage : 
-
-  * `Template`
-    * `Usage : 
-
-  * `Template`
-    * `Usage : 
-
-  * `Template`
-    * `Usage : 
-
-  * `Template`
-    * `Usage : 
-
-  * `Template`
-    * `Usage :
-
-  * `Template`
-    * `Usage : 
-
-  * `Template`
-    * `Usage : 
-
-  * `Template`
-    * `Usage : 
-
-  * `Template`
-    * `Usage : 
-
-  * `Template`
-    * `Usage : 
-
-  * `Template`
-    * `Usage : 
-
-  * `Template`
-    * `Usage : 
-
-  * `Template`
-    * `Usage : 
-
-  * `Template`
-    * `Usage : 
-
-  * `Template`
-    * `Usage : 
-
-  * `Template`
-    * `Usage : 
-
-  * `Template`
-    * `Usage : 
-
-  * `Template`
-    * `Usage : 
-
-  * `Template`
-    * `Usage : 
-
-  * `Template`
-    * `Usage : 
-
-  * `Template`
-    * `Usage : 
-
-  * `Template`
-    * `Usage :
-
-  * `Template`
-    * `Usage : 
-
-  * `Template`
-    * `Usage : 
-
-  * `Template`
-    * `Usage : 
-
-  * `Template`
-    * `Usage : 
-
-  * `Template`
-    * `Usage : 
-
-  * `Template`
-    * `Usage : 
-
-  * `Template`
-    * `Usage : 
-
-  * `Template`
-    * `Usage : 
-
 ### Destruction Spells
+
+  * `KIT_MagicAbsorb_Health`
+    * `Usage : Spells That Absorb Health`
+
+  * `KIT_MagicAbsorb_HealthCloak`
+    * `Usage : Spells That Absorb Health Around Caster`
+
+  * `KIT_MagicAbsorb_HealthRune`
+    * `Usage : Spells That Absorb Health That Are Stationary Traps`
+
+  * `KIT_MagicAbsorb_Magicka`
+    * `Usage : Spells That Absorb Magicka`
+
+  * `KIT_MagicAbsorb_MagickaCloak`
+    * `Usage : Spells That Absorb Magicka Around Caster`
+
+  * `KIT_MagicAbsorb_Stamina`
+    * `Usage : Spells That Absorb Stamina Around Caster`
+
+  * `KIT_MagicAbsorb_StaminaCloak`
+    * `Usage : Spells That Absorb Stamina Around Caster`
+
+  * `KIT_MagicDamage_Arcane`
+    * `Usage : Spells That Deal Arcane Damage`
+
+  * `KIT_MagicDamage_ArcaneCloak`
+    * `Usage : Spells That Deal Arcane Damage Around Caster`
+
+  * `KIT_MagicDamage_ArcaneRune`
+    * `Usage : Spells That Deal Arcane Damage That Are Stationary Traps`
+
+  * `KIT_MagicDamage_AshFire`
+    * `Usage : Spells That Deal Ash-Fire Damage`
+
+  * `KIT_MagicDamage_AshFireCloak`
+    * `Usage : Spells That Deal Ash-Fire Damage Around Caster`
+
+  * `KIT_MagicDamage_AshFireRune`
+    * `Usage : Spells That Deal Ash-Fire Damage That Are Stationary Traps`
+
+  * `KIT_MagicDamage_ColdFire`
+    * `Usage : Spells That Deal Cold-Fire Damage`
+
+  * `KIT_MagicDamage_ColdFireCloak`
+    * `Usage : Spells That Deal Cold-Fire Damage Around Caster`
+
+  * `KIT_MagicDamage_ColdFireRune`
+    * `Usage : Spells That Deal Cold-Fire Damage That Are Stationary Traps`
+
+  * `KIT_MagicDamage_Fire`
+    * `Usage : Spells That Deal Fire Damage`
+
+  * `KIT_MagicDamage_FireCloak`
+    * `Usage : Spells That Deal Fire Damage Around Caster`
+
+  * `KIT_MagicDamage_FireRune`
+    * `Usage : Spells That Deal Fire Damage That Are Stationary Traps`
+
+  * `KIT_MagicDamage_Frost`
+    * `Usage : Spells That Deal Frost Damage`
+
+  * `KIT_MagicDamage_FrostCloak`
+    * `Usage : Spells That Deal Frost Damage Around Caster`
+
+  * `KIT_MagicDamage_FrostRune`
+    * `Usage : Spells That Deal Frost Damage That Are Stationary Traps`
+
+  * `KIT_MagicDamage_Mixed`
+    * `Usage : Spells That Deal Mixed Damage`
+
+  * `KIT_MagicDamage_NecroticFire`
+    * `Usage : Spells That Deal Necrotic-Fire Damage`
+
+  * `KIT_MagicDamage_NecroticFireCloak`
+    * `Usage : Spells That Deal Necrotic-Fire Damage Around Caster`
+
+  * `KIT_MagicDamage_NecroticFireRune`
+    * `Usage : Spells That Deal Necrotic-Fire Damage That Are Stationary Traps`
+
+  * `KIT_MagicDamage_Shadow`
+    * `Usage : Spells That Deal Shadow Damage`
+
+  * `KIT_MagicDamage_ShadowCloak`
+    * `Usage : Spells That Deal Shadow Damage Around Caster`
+
+  * `KIT_MagicDamage_ShadowRune`
+    * `Usage : Spells That Deal Shadow Damage That Are Stationary Traps`
+
+  * `KIT_MagicDamage_Shock`
+    * `Usage : Spells That Deal Shock Damage`
+
+  * `KIT_MagicDamage_ShockCloak`
+    * `Usage : Spells That Deal Shock Damage Around Caster`
+
+  * `KIT_MagicDamage_ShockRune`
+    * `Usage : Spells That Deal Shock Damage That Are Stationary Traps`
+
+  * `KIT_Scroll_DamageVampiric`
+    * `Usage : Spells That Deal Vampiric Damage`
+
+  * `KIT_Scroll_DamageWater`
+    * `Usage : Spells That Deal Water Damage`
+
+  * `KIT_Scroll_DamageWind`
+    * `Usage : Spells That Deal Wind Damage`
 
   * `Template`
     * `Usage : 
