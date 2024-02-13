@@ -52,6 +52,12 @@
   * `KIT_Scroll_Magelight`
     * `Usage : Light Creating Scrolls`
 
+  * `KIT_Scroll_OpenLock`
+    * `Usage : Scrolls That Open Locks`
+
+  * `KIT_Scroll_ParalyzeAlt`
+    * `Usage : Alteration Scrolls That Paralyze The Target`
+
   * `KIT_Scroll_PoisonResist`
     * `Usage : Poison Resist Enhancing Scrolls`
 
@@ -75,12 +81,6 @@
 
   * `KIT_Scroll_SacrificeBlood`
     * `Usage : Scrolls That Convert Health Into Something Else`
-
-  * `KIT_Scroll_OpenLock`
-    * `Usage : Scrolls That Open Locks`
-
-  * `KIT_Scroll_ParalyzeAlt`
-    * `Usage : Alteration Scrolls That Paralyze The Target`
 
   * ~~`KIT_Scroll_Telekinesis`~~**UNUSED**
     * ~~`Usage : None`~~
@@ -218,19 +218,19 @@
     * `Usage : Scrolls That Send The Target Into A Rage`
 
   * `KIT_Scroll_ParalyzeIll`
-    * `Usage : Illusion Spells That Paralyze The Target`
+    * `Usage : Illusion Scrolls That Paralyze The Target`
 
   * `KIT_Scroll_Rally`
-    * `Usage : Spells That Increase The Targets Stats`
+    * `Usage : Scrolls That Increase The Targets Stats`
 
   * `KIT_Scroll_Sight`
-    * `Usage : Spells That Enhance Sight`
+    * `Usage : Scrolls That Enhance Sight`
 
   * `KIT_Scroll_Silence`
-    * `Usage : Spells That Make The Target Unable To Cast Magic`
+    * `Usage : Scrolls That Make The Target Unable To Cast Magic`
 
   * `KIT_Scroll_Sneak`
-    * `Usage : Spells That Make One Invisible Or Enhance Sneak`
+    * `Usage : Scrolls That Make One Invisible Or Enhance Sneak`
 
 ### Restoration Scrolls
 
@@ -274,92 +274,101 @@
   * `KIT_MagicClass_AshRune`
     * `Usage : Paralyzing Ash Spells That Are Stationary Traps`
 
-  * ~~`KIT_Scroll_ClassWind`~~**UNUSED**
+  * ~~`KIT_MagicClass_Wind`~~**UNUSED**
     * ~~`Usage : None`~~
 
-  * `KIT_Scroll_ClassWindCloak`
+  * `KIT_MagicClass_WindCloak`
     * `Usage : Wind Cloak That Staggers Enemies Around Caster`
 
-  * `KIT_Scroll_DamageArtificer`
-    * `Usage : Construct Damaging Scrolls`
+  * `KIT_MagicDamage_Artificer`
+    * `Usage : Construct Damaging Spells`
 
-  * `KIT_Scroll_Detect`
-    * `Usage : NPC Detecting Scrolls`
+  * `KIT_MagicDetect`
+    * `Usage : NPC Detecting Spells`
 
-  * `KIT_Scroll_Dispel`
-    * `Usage : Harmful Active-Effect Dispelling Scrolls`
+  * `KIT_MagicDispel`
+    * `Usage : Harmful Active-Effect Dispelling Spells`
 
-  * `KIT_Scroll_EnhanceArmor`
-    * `Usage : Armor Rating Enhancing Scrolls`
+  * `KIT_MagicEnhance_Armor`
+    * `Usage : Armor Rating Enhancing Spells`
 
-  * `KIT_Scroll_EnhanceFall`
-    * `Usage : Fall Damage Reducing Scrolls`
+  * `KIT_MagicEnhance_Breathe`
+    * `Usage : Spells That Enable Waterbreathing`
 
-  * `KIT_Scroll_EnhanceSpeed`
-    * `Usage : Walk/Run Speed Enhancing Scrolls`
+  * `KIT_MagicEnhance_Fall`
+    * `Usage : Fall Damage Reducing Spells`
+
+  * `KIT_MagicEnhance_Jump`
+    * `Usage : Spells That Enhance Jump Height`
+
+  * `KIT_MagicEnhance_Sight`
+    * `Usage : Spells That Enhance Sight`
+
+  * `KIT_MagicEnhance_Speed`
+    * `Usage : Walk/Run Speed Enhancing Spells`
 
   * `KIT_Scroll_EnhanceSwim`
-    * `Usage : Swim Speed Enhancing Scrolls`
+    * `Usage : Swim Speed Enhancing Spells`
+
+  * `KIT_MagicEnhance_Waterwalk`
+    * `Usage : Spells That Enable Waterwalking`
 
   * `KIT_Scroll_EnhanceWeight`
-    * `Usage : Carry Weight Enhancing Scrolls`
+    * `Usage : Carry Weight Enhancing Spells`
 
-  * `KIT_Scroll_FireResist`
-    * `Usage : Fire Resist Enhancing Scrolls`
+  * `KIT_MagicFireResist`
+    * `Usage : Fire Resist Enhancing Spells`
 
-  * `KIT_Scroll_FireWeaken`
-    * `Usage : Scrolls That Reduce Targets Resistance To Fire`
+  * `KIT_MagicFireWeaken`
+    * `Usage : Spells That Reduce Targets Resistance To Fire`
 
-  * `KIT_Scroll_FrostResist`
-    * `Usage : Frost Resist Enhancing Scrolls`
+  * `KIT_MagicFrostResist`
+    * `Usage : Frost Resist Enhancing Spells`
 
-  * `KIT_Scroll_FrostWeaken`
-    * `Usage : Scrolls That Reduce Targets Resistance To Frost`
+  * `KIT_MagicFrostWeaken`
+    * `Usage : Spells That Reduce Targets Resistance To Frost`
 
-  * `KIT_Scroll_Magelight`
-    * `Usage : Light Creating Scrolls`
+  * `KIT_MagicMagelight`
+    * `Usage : Light Creating Spells`
 
-  * `KIT_Scroll_PoisonResist`
-    * `Usage : Poison Resist Enhancing Scrolls`
+  * `KIT_MagicOpenLock`
+    * `Usage : Spells That Open Locks`
 
-  * `KIT_Scroll_PoisonWeaken`
-    * `Usage : Scrolls That Reduce Targets Resistance To Poison`
+  * `KIT_MagicParalyze_Alt`
+    * `Usage : Alteration Spells That Paralyze The Target`
 
-  * `KIT_Scroll_ShockResist`
-    * `Usage : Shock Resist Enhancing Scrolls`
+  * `KIT_MagicPoisonResist`
+    * `Usage : Poison Resist Enhancing Spells`
 
-  * `KIT_Scroll_ShockWeaken`
-    * `Usage : Scrolls That Reduce Targets Resistance To Shock`
+  * `KIT_MagicPoisonWeaken`
+    * `Usage : Spells That Reduce Targets Resistance To Poison`
 
-  * `KIT_Scroll_ReduceArmor`
-    * `Usage : Scrolls That Reduce Targets Armor Rating`
+  * `KIT_MagicShockResist`
+    * `Usage : Shock Resist Enhancing Spells`
 
-  * `KIT_Scroll_ReduceDamage`
-    * `Usage : Scrolls That Reduce The Targets Output Damage`
+  * `KIT_MagicShockWeaken`
+    * `Usage : Spells That Reduce Targets Resistance To Shock`
 
-  * `KIT_Scroll_ReduceSpeed`
-    * `Usage : Scrolls That Reduce The Targets Walk/Run Speed`
+  * `KIT_MagicReduce_Armor`
+    * `Usage : Spells That Reduce Targets Armor Rating`
 
-  * `KIT_Scroll_SacrificeBlood`
-    * `Usage : Scrolls That Convert Health Into Something Else`
+  * `KIT_MagicReduce_Damage`
+    * `Usage : Spells That Reduce The Targets Output Damage`
 
-  * `KIT_Scroll_OpenLock`
-    * `Usage : Scrolls That Open Locks`
+  * `KIT_MagicReduce_Speed`
+    * `Usage : Spells That Reduce The Targets Walk/Run Speed`
 
-  * `KIT_Scroll_ParalyzeAlt`
-    * `Usage : Alteration Scrolls That Paralyze The Target`
+  * `KIT_MagicReduce_SpeedRune`
+    * `Usage : Spells That Reduce The Targets Walk/Run Speed That Are Stationary Traps`
 
-  * ~~`KIT_Scroll_Telekinesis`~~**UNUSED**
-    * ~~`Usage : None`~~
+  * `KIT_MagicSacrifice_Blood`
+    * `Usage : Spells That Convert Health Into Something Else`
 
-  * ~~`KIT_Scroll_Transmute`~~**UNUSED**
-    * ~~`Usage : None`~~
+  * `KIT_MagicTelekinesis`
+    * `Usage : Spells That Enable Telekinesis`
 
-  * `KIT_Scroll_Waterbreathe`
-    * `Usage : Scrolls That Enable Waterbreathing`
-
-  * `KIT_Scroll_Waterwalk`
-    * `Usage : Scrolls That Enable Waterwalking`
+  * `KIT_MagicTransmute`
+    * `Usage : Spells That Transmute Something Into Something Else`
 
   * `Template`
     * `Usage : 
