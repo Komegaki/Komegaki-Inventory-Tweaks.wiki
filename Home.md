@@ -381,79 +381,118 @@
   * `KIT_MagicBoundWeapon`
     * `Usage : Spells That Summon Bound Weapons`
 
-  * `KIT_MagicBoundWeapon`
-    * `Usage : Spells That Summon Bound Weapons`
+  * `KIT_MagicBoundBattleAxe`
+    * `Usage : Spells That Summon A Bound Battle Axe`
 
-  * `KIT_MagicBoundWeapon`
-    * `Usage : Spells That Summon Bound Weapons`
+  * `KIT_MagicBoundBow`
+    * `Usage : Spells That Summon A Bound Bow`
 
-  * `KIT_MagicBoundWeapon`
-    * `Usage : Spells That Summon Bound Weapons`
+  * `KIT_MagicBoundDagger`
+    * `Usage : Spells That Summon A Bound Dagger`
 
-  * `KIT_MagicBoundWeapon`
-    * `Usage : Spells That Summon Bound Weapons`
+  * `KIT_MagicBoundGreatsword`
+    * `Usage : Spells That Summon A Bound Greatsword`
 
-  * `KIT_Scroll_ControlDaedra`
-    * `Usage : Spells That Control Enemy Daedra`
+  * `KIT_MagicBoundMace`
+    * `Usage : Spells That Summon A Bound Mace`
 
-  * `KIT_Scroll_HealDaedra`
+  * `KIT_MagicBoundShield`
+    * `Usage : Spells That Summon A Bound Shield`
+
+  * `KIT_MagicBoundSword`
+    * `Usage : Spells That Summon A Bound Sword`
+
+  * `KIT_MagicBoundWarAxe`
+    * `Usage : Spells That Summon A Bound War Axe`
+
+  * `KIT_MagicBoundWarhammer`
+    * `Usage : Spells That Summon A Bound Warhammer`
+
+  * `KIT_MagicHealMinion`
     * `Usage : Spells That Heal Friendly Summons`
 
-  * `KIT_Scroll_Reanimate`
+  * `KIT_MagicReanimate`
     * `Usage : Spells That Reanimate Dead NPC's`
 
-  * `KIT_Scroll_SoulTrap`
+  * `KIT_MagicSoulTrap`
     * `Usage : Spells That Soul Trap`
 
-  * `KIT_Scroll_SummonAncestor`
+  * `KIT_MagicSoulTrapCloak`
+    * `Usage : Spells That Soul Trap Enemies Around Caster`
+
+  * `KIT_MagicSummon_Ancestor`
     * `Usage : Spells That Summon Solstheim-Type Familiars`
 
-  * `KIT_Scroll_SummonArtificer`
+  * `KIT_MagicSummon_Arcane`
+    * `Usage : Spells That Summon Arcane-Type Daedra`
+
+  * `KIT_MagicSummon_Artificer`
     * `Usage : Spells That Summon Constructs`
 
-  * `KIT_Scroll_SummonAsh`
+  * `KIT_MagicSummon_Ash`
     * `Usage : Spells That Summon Ash-Type Familiars`
 
-  * `KIT_Scroll_SummonColdFire`
+  * `KIT_MagicSummon_AshFire`
+    * `Usage : Spells That Summon Ash-Fire-Type Familiars`
+
+  * `KIT_MagicSummon_ColdFire`
     * `Usage : Spells That Summon Cold-Fire-Type Daedra`
 
-  * `KIT_Scroll_SummonCreature`
+  * `KIT_MagicSummon_Creature`
     * `Usage : Spells That Summon Creatures`
 
-  * `KIT_Scroll_SummonDaedra`
+  * `KIT_MagicSummon_Daedra`
     * `Usage : Spells That Summon Daedra`
 
-  * `KIT_Scroll_SummonDruid`
+  * `KIT_MagicSummon_DaedraEldritch`
+    * `Usage : Spells That Summon Daedra Of Eldritch Relation`
+
+  * `KIT_MagicSummon_Druid`
     * `Usage : Spells That Summon Druids`
 
-  * `KIT_Scroll_SummonEldritch`
+ * `KIT_MagicSummon_Earth`
+    * `Usage : Spells That Summon Earth-Type Daedra`
+
+  * `KIT_MagicSummon_Eldritch`
     * `Usage : Spells That Summon Eldritch Entities`
 
- * `KIT_Scroll_SummonFire`
+ * `KIT_MagicSummon_Fire`
     * `Usage : Spells That Summon Fire-Type Daedra`
 
-  * `KIT_Scroll_SummonFrost`
+  * `KIT_MagicSummon_Frost`
     * `Usage : Spells That Summon Frost-Type Daedra`
 
-  * `KIT_Scroll_SummonGhost`
+  * `KIT_MagicSummon_Ghost`
     * `Usage : Spells That Summon Ghosts`
 
-  * `KIT_Scroll_SummonShock`
+  * `KIT_MagicSummon_HolyAstral`
+    * `Usage : Spells That Summon Holy Astral-Type Spirits`
+
+  * `KIT_MagicSummon_NecroticFire`
+    * `Usage : Spells That Summon Necrotic Fire-Type Daedra`
+
+  * `KIT_MagicSummon_Object`
+    * `Usage : Spells That Summon A Object Of Any Kind`
+
+  * `KIT_MagicSummon_Shadow`
+    * `Usage : Spells That Summon Shadow-Type Daedra`
+
+  * `KIT_MagicSummon_Shock`
     * `Usage : Spells That Summon Shock-Type Daedra`
 
-  * `KIT_Scroll_SummonSpirit`
+  * `KIT_MagicSummon_Spirit`
     * `Usage : Spells That Summon Spirits`
 
-  * `KIT_Scroll_SummonUndead`
+  * `KIT_MagicSummon_Undead`
     * `Usage : Spells That Summon The Undead`
 
-  * `KIT_Scroll_SummonVampiric`
+  * `KIT_MagicSummon_Vampiric`
     * `Usage : Spells That Summon Vampiric-Type Entities`
 
-  * `KIT_Scroll_SummonWind`
+  * `KIT_MagicSummon_Wind`
     * `Usage : Spells That Summon Wind-Type Daedra`
 
-  * `KIT_Scroll_Teleport`
+  * `KIT_MagicTeleport`
     * `Usage : Spells That Enable Teleporting`
 
   * `Template`
