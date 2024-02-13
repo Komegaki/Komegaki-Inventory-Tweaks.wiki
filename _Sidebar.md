@@ -1,1 +1,1 @@
-# [ProjectName](https://github.com/Komegaki/Komegaki-Inventory-Tweaks/wiki)
+# [KIT Wiki](https://github.com/Komegaki/Komegaki-Inventory-Tweaks/wiki)
