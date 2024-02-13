@@ -1,6 +1,6 @@
 # [KIT Wiki](https://github.com/Komegaki/Komegaki-Inventory-Tweaks/wiki)
 
-SCROLLS [SCRL]
+## SCROLLS [SCRL]
 
 ###  [Alteration Scrolls](https://github.com/Komegaki/Komegaki-Inventory-Tweaks/wiki#alteration-scrolls)
 
