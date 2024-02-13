@@ -238,31 +238,31 @@
     * `Usage : Scrolls That Cure Ailements`
 
   * `KIT_Scroll_DamagePoison`
-    * `Usage : Scrolls That Deal Poison Damage
+    * `Usage : Scrolls That Deal Poison Damage`
 
   * `KIT_Scroll_DamageSun`
-    * `Usage : Scrolls That Deal Sun Damage
+    * `Usage : Scrolls That Deal Sun Damage`
 
   * `KIT_Scroll_EnhanceHealth`
-    * `Usage : Scrolls That Enhance Self-Health
+    * `Usage : Scrolls That Enhance Self-Health`
 
   * `KIT_Scroll_RepelUndead`
-    * `Usage : Scrolls That Make The Undead Flee
+    * `Usage : Scrolls That Make The Undead Flee`
 
   * `KIT_Scroll_RestoreHealth`
-    * `Usage : Scrolls That Restore Health
+    * `Usage : Scrolls That Restore Health`
 
   * `KIT_Scroll_RestoreHealthCircle`
-    * `Usage : Scrolls That Restore Health In A Area
+    * `Usage : Scrolls That Restore Health In A Area`
 
   * `KIT_Scroll_RestoreMagickaCircle`
-    * `Usage : Scrolls That Restore Health In A Area
+    * `Usage : Scrolls That Restore Health In A Area`
 
   * `KIT_Scroll_RestoreStaminaCircle`
-    * `Usage : Scrolls That Stamina Health In A Area
+    * `Usage : Scrolls That Stamina Health In A Area`
 
   * `KIT_Scroll_Ward`
-    * `Usage : Scrolls That Create A Defensive Ward
+    * `Usage : Scrolls That Create A Defensive Ward`
 
 ## SPELLS [SPEL]
 
@@ -378,7 +378,19 @@
   * `KIT_MagicBoundArmor`
     * `Usage : Spells That Summon Bound Armor`
 
-  * `KIT_Scroll_BoundWeapon`
+  * `KIT_MagicBoundWeapon`
+    * `Usage : Spells That Summon Bound Weapons`
+
+  * `KIT_MagicBoundWeapon`
+    * `Usage : Spells That Summon Bound Weapons`
+
+  * `KIT_MagicBoundWeapon`
+    * `Usage : Spells That Summon Bound Weapons`
+
+  * `KIT_MagicBoundWeapon`
+    * `Usage : Spells That Summon Bound Weapons`
+
+  * `KIT_MagicBoundWeapon`
     * `Usage : Spells That Summon Bound Weapons`
 
   * `KIT_Scroll_ControlDaedra`
@@ -403,46 +415,46 @@
     * `Usage : Spells That Summon Ash-Type Familiars`
 
   * `KIT_Scroll_SummonColdFire`
-    * `Usage : Scrolls That Summon Cold-Fire-Type Daedra`
+    * `Usage : Spells That Summon Cold-Fire-Type Daedra`
 
   * `KIT_Scroll_SummonCreature`
-    * `Usage : Scrolls That Summon Creatures`
+    * `Usage : Spells That Summon Creatures`
 
   * `KIT_Scroll_SummonDaedra`
-    * `Usage : Scrolls That Summon Daedra`
+    * `Usage : Spells That Summon Daedra`
 
   * `KIT_Scroll_SummonDruid`
-    * `Usage : Scrolls That Summon Druids`
+    * `Usage : Spells That Summon Druids`
 
   * `KIT_Scroll_SummonEldritch`
-    * `Usage : Scrolls That Summon Eldritch Entities`
+    * `Usage : Spells That Summon Eldritch Entities`
 
  * `KIT_Scroll_SummonFire`
-    * `Usage : Scrolls That Summon Fire-Type Daedra`
+    * `Usage : Spells That Summon Fire-Type Daedra`
 
   * `KIT_Scroll_SummonFrost`
-    * `Usage : Scrolls That Summon Frost-Type Daedra`
+    * `Usage : Spells That Summon Frost-Type Daedra`
 
   * `KIT_Scroll_SummonGhost`
-    * `Usage : Scrolls That Summon Ghosts`
+    * `Usage : Spells That Summon Ghosts`
 
   * `KIT_Scroll_SummonShock`
-    * `Usage : Scrolls That Summon Shock-Type Daedra`
+    * `Usage : Spells That Summon Shock-Type Daedra`
 
   * `KIT_Scroll_SummonSpirit`
-    * `Usage : Scrolls That Summon Spirits`
+    * `Usage : Spells That Summon Spirits`
 
   * `KIT_Scroll_SummonUndead`
-    * `Usage : Scrolls That Summon The Undead`
+    * `Usage : Spells That Summon The Undead`
 
   * `KIT_Scroll_SummonVampiric`
-    * `Usage : Scrolls That Summon Vampiric-Type Entities`
+    * `Usage : Spells That Summon Vampiric-Type Entities`
 
   * `KIT_Scroll_SummonWind`
-    * `Usage : Scrolls That Summon Wind-Type Daedra`
+    * `Usage : Spells That Summon Wind-Type Daedra`
 
   * `KIT_Scroll_Teleport`
-    * `Usage : Scrolls That Enable Teleporting`
+    * `Usage : Spells That Enable Teleporting`
 
   * `Template`
     * `Usage : 
