@@ -160,123 +160,117 @@
     * `Usage : Scrolls That Summon Wind-Type Daedra`
 
   * `KIT_Scroll_Teleport`
-    * `Usage : Scrolls That Teleport`
+    * `Usage : Scrolls That Enable Teleporting`
 
 ### Destruction Scrolls
 
   * `Template`
-    * `Usage :`
+    * `Usage : KIT_Scroll_AbsorbHealth
 
   * `Template`
-    * `Usage :`
+    * `Usage :
 
   * `Template`
-    * `Usage :`
-
- * `Template`
-    * `Usage :`
+    * `Usage :
 
   * `Template`
-    * `Usage :`
+    * `Usage :
 
   * `Template`
-    * `Usage :`
+    * `Usage :
 
   * `Template`
-    * `Usage :`
+    * `Usage :
 
   * `Template`
-    * `Usage :`
+    * `Usage :
 
   * `Template`
-    * `Usage :`
+    * `Usage :
 
   * `Template`
-    * `Usage :`
+    * `Usage :
 
   * `Template`
-    * `Usage :`
+    * `Usage :
 
   * `Template`
-    * `Usage :`
+    * `Usage :
 
   * `Template`
-    * `Usage :`
+    * `Usage :
 
   * `Template`
-    * `Usage :`
+    * `Usage :
 
   * `Template`
-    * `Usage :`
-
- * `Template`
-    * `Usage :`
+    * `Usage :
 
   * `Template`
-    * `Usage :`
+    * `Usage :
 
   * `Template`
-    * `Usage :`
+    * `Usage :
 
   * `Template`
-    * `Usage :`
+    * `Usage :
 
   * `Template`
-    * `Usage :`
+    * `Usage :
 
   * `Template`
-    * `Usage :`
+    * `Usage :
 
   * `Template`
-    * `Usage :`
+    * `Usage :
 
   * `Template`
-    * `Usage :`
+    * `Usage :
 
   * `Template`
-    * `Usage :`
+    * `Usage :
 
   * `Template`
-    * `Usage :`
+    * `Usage :
 
   * `Template`
-    * `Usage :`
+    * `Usage :
 
   * `Template`
-    * `Usage :`
-
- * `Template`
-    * `Usage :`
+    * `Usage :
 
   * `Template`
-    * `Usage :`
+    * `Usage :
 
   * `Template`
-    * `Usage :`
+    * `Usage :
 
   * `Template`
-    * `Usage :`
+    * `Usage :
 
   * `Template`
-    * `Usage :`
+    * `Usage :
 
   * `Template`
-    * `Usage :`
+    * `Usage :
 
   * `Template`
-    * `Usage :`
+    * `Usage :
 
   * `Template`
-    * `Usage :`
+    * `Usage :
 
   * `Template`
-    * `Usage :`
+    * `Usage :
 
   * `Template`
-    * `Usage :`
+    * `Usage :
 
   * `Template`
-    * `Usage :`
+    * `Usage :
 
   * `Template`
-    * `Usage :`
+    * `Usage :
+
+  * `Template`
+    * `Usage :
