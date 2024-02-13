@@ -123,6 +123,9 @@
   * `KIT_Scroll_SummonAsh`
     * `Usage : Scrolls That Summon Ash-Type Familiars`
 
+  * `KIT_Scroll_SummonColdFire`
+    * `Usage : Scrolls That Summon Cold-Fire-Type Daedra`
+
   * `KIT_Scroll_SummonCreature`
     * `Usage : Scrolls That Summon Creatures`
 
@@ -164,113 +167,147 @@
 
 ### Destruction Scrolls
 
+  * `KIT_Scroll_AbsorbHealth`
+    * `Usage : Scrolls That Absorb Health`
+
+  * `KIT_Scroll_AbsorbMagicka`
+    * `Usage : Scrolls That Absorb Magicka`
+
+  * `KIT_Scroll_AbsorbStamina`
+    * `Usage : Scrolls That Absorb Stamina`
+
+  * `KIT_Scroll_DamageColdFire`
+    * `Usage : Scrolls That Deal Cold-Fire Damage`
+
+  * `KIT_Scroll_DamageFire`
+    * `Usage : Scrolls That Deal Fire Damage`
+
+  * `KIT_Scroll_DamageFrost`
+    * `Usage : Scrolls That Deal Frost Damage`
+
+  * `KIT_Scroll_DamageShadow`
+    * `Usage : Scrolls That Deal Shadow Damage`
+
+  * `KIT_Scroll_DamageShock`
+    * `Usage : Scrolls That Deal Shock Damage`
+
+  * `KIT_Scroll_DamageVampiric`
+    * `Usage : Scrolls That Deal Vampiric Damage`
+
+  * `KIT_Scroll_DamageWater`
+    * `Usage : Scrolls That Deal Water Damage`
+
+  * `KIT_Scroll_DamageWind`
+    * `Usage : Scrolls That Deal Wind Damage`
+
+### Illusion Scrolls
+
+  * `KIT_Scroll_Charm`
+    * `Usage : Scrolls That Calm The Target`
+
+  * `KIT_Scroll_Control`
+    * `Usage : Scrolls That Place The Target Under Your Control`
+
+  * `KIT_Scroll_Etheral`
+    * `Usage : Scrolls That Make One Etheral`
+
+  * `KIT_Scroll_Fear`
+    * `Usage : Scrolls That Make The Target Flee`
+
+  * `KIT_Scroll_Frenzy`
+    * `Usage : Scrolls That Send The Target Into A Rage`
+
+  * `KIT_Scroll_ParalyzeIll`
+    * `Usage : Illusion Spells That Paralyze The Target`
+
+  * `KIT_Scroll_Rally`
+    * `Usage : Spells That Increase The Targets Stats`
+
+  * `KIT_Scroll_Sight`
+    * `Usage : Spells That Enhance Sight`
+
+  * `KIT_Scroll_Silence`
+    * `Usage : Spells That Make The Target Unable To Cast Magic`
+
+  * `KIT_Scroll_Sneak`
+    * `Usage : Spells That Make One Invisible Or Enhance Sneak`
+
+### Restoration Scrolls
+
+  * `KIT_Scroll_Cure`
+    * `Usage : Scrolls That Cure Ailements
+
   * `Template`
-    * `Usage : KIT_Scroll_AbsorbHealth
+    * `Usage : 
+
+  * `Template`
+    * `Usage : 
+
+  * `Template`
+    * `Usage : 
+
+  * `Template`
+    * `Usage : 
+
+  * `Template`
+    * `Usage : 
+
+  * `Template`
+    * `Usage : 
+
+  * `Template`
+    * `Usage : 
+
+  * `Template`
+    * `Usage : 
+
+  * `Template`
+    * `Usage : 
+
+  * `Template`
+    * `Usage : 
+
+  * `Template`
+    * `Usage : 
+
+  * `Template`
+    * `Usage : 
+
+  * `Template`
+    * `Usage : 
+
+  * `Template`
+    * `Usage : 
+
+  * `Template`
+    * `Usage : 
+
+  * `Template`
+    * `Usage : 
 
   * `Template`
     * `Usage :
 
   * `Template`
-    * `Usage :
+    * `Usage : 
 
   * `Template`
-    * `Usage :
+    * `Usage : 
 
   * `Template`
-    * `Usage :
+    * `Usage : 
 
   * `Template`
-    * `Usage :
+    * `Usage : 
 
   * `Template`
-    * `Usage :
+    * `Usage : 
 
   * `Template`
-    * `Usage :
+    * `Usage : 
 
   * `Template`
-    * `Usage :
+    * `Usage : 
 
   * `Template`
-    * `Usage :
-
-  * `Template`
-    * `Usage :
-
-  * `Template`
-    * `Usage :
-
-  * `Template`
-    * `Usage :
-
-  * `Template`
-    * `Usage :
-
-  * `Template`
-    * `Usage :
-
-  * `Template`
-    * `Usage :
-
-  * `Template`
-    * `Usage :
-
-  * `Template`
-    * `Usage :
-
-  * `Template`
-    * `Usage :
-
-  * `Template`
-    * `Usage :
-
-  * `Template`
-    * `Usage :
-
-  * `Template`
-    * `Usage :
-
-  * `Template`
-    * `Usage :
-
-  * `Template`
-    * `Usage :
-
-  * `Template`
-    * `Usage :
-
-  * `Template`
-    * `Usage :
-
-  * `Template`
-    * `Usage :
-
-  * `Template`
-    * `Usage :
-
-  * `Template`
-    * `Usage :
-
-  * `Template`
-    * `Usage :
-
-  * `Template`
-    * `Usage :
-
-  * `Template`
-    * `Usage :
-
-  * `Template`
-    * `Usage :
-
-  * `Template`
-    * `Usage :
-
-  * `Template`
-    * `Usage :
-
-  * `Template`
-    * `Usage :
-
-  * `Template`
-    * `Usage :
+    * `Usage : 
