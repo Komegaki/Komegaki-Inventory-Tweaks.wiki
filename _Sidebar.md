@@ -2,6 +2,6 @@
 
 ## SCROLLS [SCRL]
 
-###  *[Alteration Scrolls](https://github.com/Komegaki/Komegaki-Inventory-Tweaks/wiki#alteration-scrolls)
+###  * [Alteration Scrolls](https://github.com/Komegaki/Komegaki-Inventory-Tweaks/wiki#alteration-scrolls)
 
-###  *[Conjuration Scrolls](https://github.com/Komegaki/Komegaki-Inventory-Tweaks/wiki#conjuration-scrolls)
+###  * [Conjuration Scrolls](https://github.com/Komegaki/Komegaki-Inventory-Tweaks/wiki#conjuration-scrolls)
