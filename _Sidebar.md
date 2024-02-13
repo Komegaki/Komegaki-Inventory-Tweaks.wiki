@@ -1,1 +1,1 @@
-# [ProjectName](https://github.com/GroundAura/Project-Template/wiki)
+# [ProjectName](https://github.com/Komegaki/Komegaki-Inventory-Tweaks/wiki)
