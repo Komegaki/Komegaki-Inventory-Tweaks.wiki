@@ -11,7 +11,7 @@
     * ~~`Usage : None`~~
 
   * `KIT_Scroll_ClassWindCloak`
-    * `Usage : Mysticism Wind Cloak`
+    * `Usage : Wind Cloak That Staggers Enemies Around Caster`
 
   * `KIT_Scroll_DamageArtificer`
     * `Usage : Construct Damaging Scrolls`
@@ -369,6 +369,235 @@
 
   * `KIT_MagicTransmute`
     * `Usage : Spells That Transmute Something Into Something Else`
+
+### Conjuration Spells
+
+  * `KIT_MagicBanish`
+    * `Usage : Spells That Banish Enemy Daedra`
+
+  * `KIT_MagicBoundArmor`
+    * `Usage : Spells That Summon Bound Armor`
+
+  * `KIT_Scroll_BoundWeapon`
+    * `Usage : Spells That Summon Bound Weapons`
+
+  * `KIT_Scroll_ControlDaedra`
+    * `Usage : Spells That Control Enemy Daedra`
+
+  * `KIT_Scroll_HealDaedra`
+    * `Usage : Spells That Heal Friendly Summons`
+
+  * `KIT_Scroll_Reanimate`
+    * `Usage : Spells That Reanimate Dead NPC's`
+
+  * `KIT_Scroll_SoulTrap`
+    * `Usage : Spells That Soul Trap`
+
+  * `KIT_Scroll_SummonAncestor`
+    * `Usage : Spells That Summon Solstheim-Type Familiars`
+
+  * `KIT_Scroll_SummonArtificer`
+    * `Usage : Spells That Summon Constructs`
+
+  * `KIT_Scroll_SummonAsh`
+    * `Usage : Spells That Summon Ash-Type Familiars`
+
+  * `KIT_Scroll_SummonColdFire`
+    * `Usage : Scrolls That Summon Cold-Fire-Type Daedra`
+
+  * `KIT_Scroll_SummonCreature`
+    * `Usage : Scrolls That Summon Creatures`
+
+  * `KIT_Scroll_SummonDaedra`
+    * `Usage : Scrolls That Summon Daedra`
+
+  * `KIT_Scroll_SummonDruid`
+    * `Usage : Scrolls That Summon Druids`
+
+  * `KIT_Scroll_SummonEldritch`
+    * `Usage : Scrolls That Summon Eldritch Entities`
+
+ * `KIT_Scroll_SummonFire`
+    * `Usage : Scrolls That Summon Fire-Type Daedra`
+
+  * `KIT_Scroll_SummonFrost`
+    * `Usage : Scrolls That Summon Frost-Type Daedra`
+
+  * `KIT_Scroll_SummonGhost`
+    * `Usage : Scrolls That Summon Ghosts`
+
+  * `KIT_Scroll_SummonShock`
+    * `Usage : Scrolls That Summon Shock-Type Daedra`
+
+  * `KIT_Scroll_SummonSpirit`
+    * `Usage : Scrolls That Summon Spirits`
+
+  * `KIT_Scroll_SummonUndead`
+    * `Usage : Scrolls That Summon The Undead`
+
+  * `KIT_Scroll_SummonVampiric`
+    * `Usage : Scrolls That Summon Vampiric-Type Entities`
+
+  * `KIT_Scroll_SummonWind`
+    * `Usage : Scrolls That Summon Wind-Type Daedra`
+
+  * `KIT_Scroll_Teleport`
+    * `Usage : Scrolls That Enable Teleporting`
+
+  * `Template`
+    * `Usage : 
+
+  * `Template`
+    * `Usage : 
+
+  * `Template`
+    * `Usage : 
+
+  * `Template`
+    * `Usage : 
+
+  * `Template`
+    * `Usage : 
+
+  * `Template`
+    * `Usage : 
+
+  * `Template`
+    * `Usage : 
+
+  * `Template`
+    * `Usage : 
+
+  * `Template`
+    * `Usage :
+
+  * `Template`
+    * `Usage : 
+
+  * `Template`
+    * `Usage : 
+
+  * `Template`
+    * `Usage : 
+
+  * `Template`
+    * `Usage : 
+
+  * `Template`
+    * `Usage : 
+
+  * `Template`
+    * `Usage : 
+
+  * `Template`
+    * `Usage : 
+
+  * `Template`
+    * `Usage : 
+
+  * `Template`
+    * `Usage : 
+
+  * `Template`
+    * `Usage : 
+
+  * `Template`
+    * `Usage : 
+
+  * `Template`
+    * `Usage : 
+
+  * `Template`
+    * `Usage : 
+
+  * `Template`
+    * `Usage : 
+
+  * `Template`
+    * `Usage : 
+
+  * `Template`
+    * `Usage : 
+
+  * `Template`
+    * `Usage :
+
+  * `Template`
+    * `Usage : 
+
+  * `Template`
+    * `Usage : 
+
+  * `Template`
+    * `Usage : 
+
+  * `Template`
+    * `Usage : 
+
+  * `Template`
+    * `Usage : 
+
+  * `Template`
+    * `Usage : 
+
+  * `Template`
+    * `Usage : 
+
+  * `Template`
+    * `Usage : 
+
+  * `Template`
+    * `Usage : 
+
+  * `Template`
+    * `Usage : 
+
+  * `Template`
+    * `Usage : 
+
+  * `Template`
+    * `Usage : 
+
+  * `Template`
+    * `Usage : 
+
+  * `Template`
+    * `Usage : 
+
+  * `Template`
+    * `Usage : 
+
+  * `Template`
+    * `Usage : 
+
+  * `Template`
+    * `Usage :
+
+  * `Template`
+    * `Usage : 
+
+  * `Template`
+    * `Usage : 
+
+  * `Template`
+    * `Usage : 
+
+  * `Template`
+    * `Usage : 
+
+  * `Template`
+    * `Usage : 
+
+  * `Template`
+    * `Usage : 
+
+  * `Template`
+    * `Usage : 
+
+  * `Template`
+    * `Usage : 
+
+### Destruction Spells
 
   * `Template`
     * `Usage : 
