@@ -8,7 +8,7 @@
     * `Usage : Paralyzing Ash Scrolls`
 
   * ~~`KIT_Scroll_ClassWind`~~**UNUSED**
-    * `Usage : None`
+    * ~~`Usage : None`~~
 
   * `KIT_Scroll_ClassWindCloak`
     * `Usage : Mysticism Wind Cloak`
@@ -83,10 +83,10 @@
     * `Usage : Alteration Scrolls That Paralyze The Target`
 
   * ~~`KIT_Scroll_Telekinesis`~~**UNUSED**
-    * `Usage : None`
+    * ~~`Usage : None`~~
 
   * ~~`KIT_Scroll_Transmute`~~**UNUSED**
-    * `Usage : None`
+    * ~~`Usage : None`~~
 
   * `KIT_Scroll_Waterbreathe`
     * `Usage : Scrolls That Enable Waterbreathing`
