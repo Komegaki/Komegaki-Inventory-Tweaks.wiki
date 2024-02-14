@@ -602,52 +602,262 @@
   * `KIT_Scroll_DamageWind`
     * `Usage : `
 
-  * `Template`
+### Illusion Spells
+
+  * `KIT_MagicCharm`
     * `Usage : 
 
-  * `Template`
+  * `KIT_MagicCharmRune`
     * `Usage : 
 
-  * `Template`
+  * `KIT_MagicClairvoyance`
     * `Usage : 
 
-  * `Template`
+  * `KIT_MagicControl`
     * `Usage : 
 
-  * `Template`
+  * `KIT_MagicControlRune`
     * `Usage : 
 
-  * `Template`
+  * `KIT_MagicEnhance_Sight`
     * `Usage : 
 
-  * `Template`
+  * `KIT_MagicEtheral`
     * `Usage : 
 
-  * `Template`
+  * `KIT_MagicFear`
     * `Usage : 
 
-  * `Template`
+  * `KIT_MagicFearRune`
     * `Usage :
 
-  * `Template`
+  * `KIT_MagicFrenzy`
     * `Usage : 
 
-  * `Template`
+  * `KIT_MagicFrenzyRune`
     * `Usage : 
 
-  * `Template`
+  * `KIT_MagicParalyze_Ill`
     * `Usage : 
 
-  * `Template`
+  * `KIT_MagicParalyze_IllRune`
     * `Usage : 
 
-  * `Template`
+  * `KIT_MagicRally`
     * `Usage : 
 
-  * `Template`
+  * `KIT_MagicSilence`
     * `Usage : 
 
-  * `Template`
+  * `KIT_MagicSilenceRune`
+    * `Usage : 
+
+  * `KIT_MagicSneak`
+    * `Usage : 
+
+### Restoration Spells
+
+  * `KIT_MagicCure`
+    * `Usage : 
+
+  * `KIT_MagicDamage_Eldritch`
+    * `Usage : 
+
+  * `KIT_MagicDamage_EldritchCloak`
+    * `Usage : 
+
+  * `KIT_MagicDamage_EldritchRune`
+    * `Usage : 
+
+  * `KIT_MagicDamage_HolyAstral`
+    * `Usage : 
+
+  * `KIT_MagicDamage_HolyAstralCloak`
+    * `Usage : 
+
+  * `KIT_MagicDamage_HolyAstralRune`
+    * `Usage : 
+
+  * `KIT_MagicDamage_HolyLunar`
+    * `Usage : 
+
+  * `KIT_MagicDamage_HolyLunarCloak`
+    * `Usage : 
+
+  * `KIT_MagicDamage_HolyLunarRune`
+    * `Usage :
+
+  * `KIT_MagicDamage_Poison`
+    * `Usage : 
+
+  * `KIT_MagicDamage_PoisonCloak`
+    * `Usage : 
+
+  * `KIT_MagicDamage_PoisonRune`
+    * `Usage : 
+
+  * `KIT_MagicDamage_Sun`
+    * `Usage : 
+
+  * `KIT_MagicDamage_SunCloak`
+    * `Usage : 
+
+  * `KIT_MagicDamage_SunRune`
+    * `Usage : 
+
+  * `KIT_MagicRepelUndead`
+    * `Usage : 
+
+  * `KIT_MagicRestore_Health`
+    * `Usage : 
+
+  * `KIT_MagicRestore_HealthCircle`
+    * `Usage : 
+
+  * `KIT_MagicRestore_HealthOther`
+    * `Usage : 
+
+  * `KIT_MagicRestore_MagickaCircle`
+    * `Usage : 
+
+  * `KIT_MagicRestore_Stamina`
+    * `Usage : 
+
+  * `KIT_MagicRestore_StaminaCircle`
+    * `Usage : 
+
+  * `KIT_MagicEnhance_Health`
+    * `Usage : 
+
+  * `KIT_MagicEnhance_Stamina`
+    * `Usage : 
+
+  * `KIT_MagicEnhance_Magicka`
+    * `Usage : 
+
+  * `KIT_MagicWard`
+    * `Usage :
+
+### Special Powers
+
+  * `KIT_MagicAbsorb_HealthCloakPower`
+    * `Usage : 
+
+  * `KIT_MagicAbsorb_HealthShadowPower`
+    * `Usage : 
+
+  * `KIT_MagicBardPower`
+    * `Usage : 
+
+  * `KIT_MagicConfigurePower`
+    * `Usage : 
+
+  * `KIT_MagicControl_VampiricPower`
+    * `Usage : 
+
+  * `KIT_MagicDamage_EldritchPower`
+    * `Usage : 
+
+  * `KIT_MagicDamage_SteamPower`
+    * `Usage : 
+
+  * `KIT_MagicDamagePoison_DoomstonePower`
+    * `Usage : 
+
+  * `KIT_MagicEnhanceAttack_EldritchPower`
+    * `Usage : 
+
+  * `KIT_MagicEnhanceCasting_EldritchPower`
+    * `Usage : 
+
+  * `KIT_MagicEnhanceFall_EldritchPower`
+    * `Usage : 
+
+  * `KIT_MagicEnhanceSight_VampiricPower`
+    * `Usage : 
+
+  * `KIT_MagicEnhanceSneak_DoomstonePower`
+    * `Usage : 
+
+  * `KIT_MagicEnhanceSneak_ShadowPower`
+    * `Usage : 
+
+  * `KIT_MagicEnhanceSneak_VampiricPower`
+    * `Usage : 
+
+  * `KIT_MagicFear_VampiricPower`
+    * `Usage : 
+
+  * `KIT_MagicFrenzy_ShadowPower`
+    * `Usage : 
+
+  * `KIT_MagicEnhanceCasting_MakerStonePower`
+    * `Usage : 
+
+  * `KIT_MagicRestore_Health_MakerStonePower`
+    * `Usage : 
+
+  * `KIT_MagicRace_AltmerPower`
+    * `Usage : 
+
+  * `KIT_MagicRace_ArgonianPower`
+    * `Usage : 
+
+  * `KIT_MagicRace_BosmerPower`
+    * `Usage : 
+
+  * `KIT_MagicRace_BretonPower`
+    * `Usage : 
+
+  * `KIT_MagicRace_DunmerPower`
+    * `Usage : 
+
+  * `KIT_MagicRace_ImperialPower`
+    * `Usage : 
+
+  * `KIT_MagicRace_KhajiitPower`
+    * `Usage : 
+
+  * `KIT_MagicRace_NordPower`
+    * `Usage : 
+
+  * `KIT_MagicRace_OrcPower`
+    * `Usage : 
+
+  * `KIT_MagicRace_RedguardPower`
+    * `Usage : 
+
+  * `KIT_MagicReanimate_DoomstonePower`
+    * `Usage : 
+
+  * `KIT_MagicReduceDamage_DoomstonePower`
+    * `Usage : 
+
+  * `KIT_MagicReduceDamage_EldritchPower`
+    * `Usage : 
+
+  * `KIT_MagicSacrifice_BloodPower`
+    * `Usage : 
+
+  * `KIT_MagicSummon_ArnielPower`
+    * `Usage : 
+
+  * `KIT_MagicSummon_SpiritFrostPower`
+    * `Usage : 
+
+  * `KIT_MagicSummon_SpiritShadowPower`
+    * `Usage : 
+
+  * `KIT_MagicSummon_UnboundDremoraPower`
+    * `Usage : 
+
+  * `KIT_MagicTransform_BeastPower`
+    * `Usage : 
+
+  * `KIT_MagicTransform_VampiricPower`
+    * `Usage : 
+
+  * `OCF_MgefPowerAction_Pray`
     * `Usage : 
 
   * `Template`
