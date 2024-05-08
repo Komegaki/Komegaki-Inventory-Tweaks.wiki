@@ -1,4 +1,4 @@
-# Komegaki's Inventory Tweaks - Intro/Explanation
+# Komegaki's Inventory Tweaks - Intro
 
 Komegaki's
 
