@@ -36,4 +36,13 @@ When we add icons and color, a new problem happens, you can see how things start
 
 In this picture, things look a little more “clumped” and maybe “organized” right? Well it’s because they are! In this case, For misc. items, we sort by the column’s TYPE, and then NAME. This leads to clumping and makes things look less “messy”. On top of this your inventory will become more “organized” in the long run! Not so complicated right?
 
+# Part 2 : Armor Sorting
 
+For Armor, Armor is sorted by mainly three things, utility, weight class and the human skeleton (this will make sense later trust me)
+For now, let me introduce a single picture, in simple wording, this is how the armor sorting goes from top to bottom.
+
+![](https://i.imgur.com/zE3liqz.png)
+
+So firstly, heavy armor will go on top, and then light armor and then clothing/unarmored, not that hard right? Let us imagine this system for a helmets to start. You have heavy helmets, light helmets and then clothing helmets in that order from top to bottom. Now when all the helmet sorting is properly completed, that (heavy->light->clothing) sorting RESTARTS with the next type of item below. Here is a example picture to help you understand (see below)
+
+![](https://i.imgur.com/j5NrxA8.png)
