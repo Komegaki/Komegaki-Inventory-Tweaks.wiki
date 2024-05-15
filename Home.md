@@ -46,3 +46,16 @@ For now, let me introduce a single picture, in simple wording, this is how the a
 So firstly, heavy armor will go on top, and then light armor and then clothing/unarmored, not that hard right? Let us imagine this system for a helmets to start. You have heavy helmets, light helmets and then clothing helmets in that order from top to bottom. Now when all the helmet sorting is properly completed, that (heavy->light->clothing) sorting RESTARTS with the next type of item below. Here is a example picture to help you understand (see below)
 
 ![](https://i.imgur.com/j5NrxA8.png)
+
+# Part 3 : Armor Sorting Pt. 2
+
+Now I have a question to ask you dear reader, after helmets, what do you think gets sorted next? The correct answer is chestplates. Why chestplates? When you see the picture below I want you to think about "the human skeleton".
+
+![](https://i.imgur.com/OseyTQy.png)
+
+Another important piece of information regarding armor sorting is that I personally believe shields, helmets, chestplates, gloves and boots are items that you will be switching MUCH more often then lets say... rings, amulets, backpacks and cloaks...
+Now that we have that information, let us consider shields, helmets, chestplates, gloves and boots "Core Armor Items". So in that thinking, "Core Armor Items" are important, and shall be displayed at the top of your inventory, whereas anything outside "Core Armor Items" will be at the very bottom of your inventory EG. rings and amulets. Now that we have this information, let us take a look at a full armor inventory. (see picture below)
+
+![](https://i.imgur.com/X8hdAkl.png)
+
+I hope this helps you wrap your head around armor sorting!
