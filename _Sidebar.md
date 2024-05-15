@@ -1,4 +1,4 @@
-# [Intro](https://github.com/Komegaki/Komegaki-Inventory-Tweaks/wiki#komegakis-inventory-tweaks---intro)
+# [Intro to KIT](https://github.com/Komegaki/Komegaki-Inventory-Tweaks/wiki#komegakis-inventory-tweaks---intro)
 
 # [KIT Sorting](https://github.com/Komegaki/Komegaki-Inventory-Tweaks/wiki#komegakis-inventory-tweaks---understanding-kit-sorting)
 
