@@ -36,7 +36,7 @@ When we add icons and color, a new problem happens, you can see how things start
 
 In this picture, things look a little more “clumped” and maybe “organized” right? Well it’s because they are! In this case, For misc. items, we sort by the column’s TYPE, and then NAME. This leads to clumping and makes things look less “messy”. On top of this your inventory will become more “organized” in the long run! Not so complicated right?
 
-# Part 2 : Armor Sorting
+# Part 3 : Armor Sorting
 
 For Armor, Armor is sorted by mainly three things, utility, weight class and the human skeleton (this will make sense later trust me)
 For now, let me introduce a single picture, in simple wording, this is how the armor sorting goes from top to bottom.
@@ -47,7 +47,7 @@ So firstly, heavy armor will go on top, and then light armor and then clothing/u
 
 ![](https://i.imgur.com/j5NrxA8.png)
 
-# Part 3 : Armor Sorting Pt. 2
+# Part 4 : Armor Sorting Pt. 2
 
 Now I have a question to ask you dear reader, after helmets, what do you think gets sorted next? The correct answer is chestplates. Why chestplates? When you see the picture below I want you to think about "the human skeleton".
 
