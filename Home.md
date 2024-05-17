@@ -58,4 +58,4 @@ Now that we have that information, let us consider shields, helmets, chestplates
 
 ![](https://i.imgur.com/X8hdAkl.png)
 
-I hope this helps you wrap your head around armor sorting!
+I hope this helps you wrap your head around armor sorting! (I have not written the rest of the wiki, WIP! Thanks for understanding <3)
