@@ -1,1 +1,1 @@
-![image](https://github.com/Komegaki/Komegaki-Inventory-Tweaks/assets/151319580/aaeebac4-099a-4077-9c66-166dd7f72bb1)
+![image](https://github.com/user-attachments/assets/2cec9642-9ca9-43e8-b677-35d161eef119)
