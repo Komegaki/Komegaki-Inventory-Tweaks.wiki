@@ -1,4 +1,4 @@
-# [KIT Wiki - Landing Page](https://github.com/Komegaki/Komegaki-Inventory-Tweaks/wiki)
+# [KIT GitHub Wiki - Landing Page](https://github.com/Komegaki/Komegaki-Inventory-Tweaks/wiki)
 
 # [KIT Keyword Information](https://github.com/Komegaki/Komegaki-Inventory-Tweaks/wiki/KIT-Keyword-Information)
 
