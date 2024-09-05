@@ -1,2 +1,0 @@
-# Keyword Information
-Placeholder
