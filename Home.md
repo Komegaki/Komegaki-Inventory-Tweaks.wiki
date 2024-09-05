@@ -1,3 +1,3 @@
 # Komegaki's Inventory Tweaks (KIT) - Wiki Landing Page
 
-This is the Landing Page for the KIT Wiki, currently redoing everything.
+This is the landing page for the KIT wiki, currently redoing everything.
