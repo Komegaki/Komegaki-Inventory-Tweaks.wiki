@@ -1,11 +1,7 @@
-# [Intro to KIT](https://github.com/Komegaki/Komegaki-Inventory-Tweaks/wiki#komegakis-inventory-tweaks---intro)
+# [KIT Wiki - Landing Page](https://github.com/Komegaki/Komegaki-Inventory-Tweaks/wiki)
 
-# [KIT Sorting](https://github.com/Komegaki/Komegaki-Inventory-Tweaks/wiki#komegakis-inventory-tweaks---understanding-kit-sorting)
+# [Resource ‐ Keyword Information](https://github.com/Komegaki/Komegaki-Inventory-Tweaks/wiki/Resource-%E2%80%90-Keyword-Information)
 
-## [Part 1 - The Basics](https://github.com/Komegaki/Komegaki-Inventory-Tweaks/wiki#part-1--kit-sorting-why)
+# [Resource ‐ KIT Sorting Explained](https://github.com/Komegaki/Komegaki-Inventory-Tweaks/wiki/Resource-%E2%80%90-KIT-Sorting-Explained)
 
-## [Part 2 - The Basics](https://github.com/Komegaki/Komegaki-Inventory-Tweaks/wiki#part-2--kit-sorting---why-pt-2)
-
-## [Part 3 - Armor Sorting](https://github.com/Komegaki/Komegaki-Inventory-Tweaks/wiki#part-3--armor-sorting)
-
-## [Part 4 - Armor Sorting](https://github.com/Komegaki/Komegaki-Inventory-Tweaks/wiki#part-4--armor-sorting-pt-2)
+# [Resource ‐ Notes For Translators](https://github.com/Komegaki/Komegaki-Inventory-Tweaks/wiki/Resource-%E2%80%90-Notes-For-Translators)
