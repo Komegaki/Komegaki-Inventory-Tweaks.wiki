@@ -25,3 +25,24 @@ As for normal magic, spells and tomes, the first thing KIT does is look for the 
 
 For Misc. Item Sorting, I will explain the problem, and then the solution (meaning, KIT Sorting). The picture shown below is just SkyUI.
 
+![KITWikiPic_3](https://github.com/user-attachments/assets/01c56735-d527-4028-9517-55f642c16f40)
+
+Now this is the picture above, but with icons and color added.
+
+![KITWikiPic_4](https://github.com/user-attachments/assets/ca29b552-4808-4041-a2eb-f4d0839e246a)
+
+When we add icons and color, a new problem happens, you can see how things start to get a little messy right? Well KIT Sorting is also a solution to that problem. (See picture below)
+
+![KITWikiPic_5](https://github.com/user-attachments/assets/d01d9484-21ea-4b29-8ee9-309b3aab534a)
+
+In this picture, things look a little more “clumped” and maybe “organized” right? Well it’s because they are! In this case, For misc. items, we sort by the column’s TYPE, and then NAME. This leads to clumping and makes things look less “messy”. On top of this your inventory will become more “organized” in the long run! Not so complicated right?
+
+# Part 3: Armor Sorting
+
+For Armor, Armor is sorted by mainly three things. Utility, weight class and the human skeleton (this will make sense later trust me). For now, let me introduce a single picture, in simple wording, this is how the armor sorting goes from top to bottom.
+
+![KITWikiPic_6](https://github.com/user-attachments/assets/a14290f0-5612-4e8d-bd29-3d1483dad0b2)
+
+So firstly, heavy armor will go on top, and then light armor and then clothing/unarmored, not that hard right? Now let us imagine this system for a helmets to start. You have heavy helmets, light helmets and then unarmored helmets in that order from top to bottom. Now when all the helmet sorting is properly completed, that (heavy->light->clothing) sorting RESTARTS with the next type of item below. Here is a example picture to help you understand (see below)
+
+![KITWikiPic_7](https://github.com/user-attachments/assets/849145c6-1448-4791-a457-f14b09b5a30b)
