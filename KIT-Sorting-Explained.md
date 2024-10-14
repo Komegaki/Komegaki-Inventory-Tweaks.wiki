@@ -46,3 +46,8 @@ For Armor, Armor is sorted by mainly three things. Utility, weight class and the
 So firstly, heavy armor will go on top, and then light armor and then clothing/unarmored, not that hard right? Now let us imagine this system for a helmets to start. You have heavy helmets, light helmets and then unarmored helmets in that order from top to bottom. Now when all the helmet sorting is properly completed, that (heavy->light->clothing) sorting RESTARTS with the next type of item below. Here is a example picture to help you understand (see below)
 
 ![KITWikiPic_7](https://github.com/user-attachments/assets/849145c6-1448-4791-a457-f14b09b5a30b)
+
+Continuing with armor sorting, now that we understand how different weight classes are sorted (and explained), we are going to move on to the other two ways that armor is sorted (and explained). This is where utility/usage and "the human skeleton" come in (see pictures below).
+
+![KITWikiPic_8](https://github.com/user-attachments/assets/d28b8dcf-83a1-4444-8fa4-ba81d6510f72)
+![KITWikiPic_9](https://github.com/user-attachments/assets/f4317c56-0561-402d-9a25-c77e44822040)
