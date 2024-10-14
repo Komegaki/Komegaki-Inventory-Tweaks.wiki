@@ -64,7 +64,7 @@ To start off with weapon sorting, picture below is (in simple terms) how weapon 
 
 ![KITWikiPic_11](https://github.com/user-attachments/assets/0b368a79-371f-4186-b2db-fad6a9bf26b4)
 
-Now to explain things further, in Skyrim, weapons that are not actually the weapon that they are (eg. a sword is not really a katana) are normally given the closest "Vanilla Skyrim" keyword in order to make perks work for those weapons. So a one handed katana would normally be given the Skyrim "One Handed Sword" keyword to make the one handed katana benefit from the "One Handed Sword" perks.
+Now to explain things further, in Skyrim, weapons that are not actually the weapon that they are (eg. a katana is not really a sword) are normally given the closest "Vanilla Skyrim" keyword in order to make perks work for those weapons. So a one handed katana would normally be given the Skyrim "One Handed Sword" keyword to make the one handed katana benefit from the "One Handed Sword" perks.
 
 In this thinking, weapons that act like this we shall call "subtypes". For example a one handed katana would be a "subtype" of a one handed sword (for further explanation, see the picture below).
 
