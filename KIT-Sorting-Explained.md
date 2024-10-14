@@ -55,3 +55,25 @@ Continuing with armor sorting, now that we understand how different weight class
 Continuing on armor "utility/usage", you might have noticed that in the picture above, shields are above armor like helmets etc. Why is that? This is where "utility/usage" come in. If you are playing a character such as a sword and shield knight for example, you are most likely going to be switching your shield more than lets say... boots for example right? Because shields have a high "usage rate" (for lack of a better word) they are at the very top of your armor inventory.
 
 The opposite is true for armor items like accessories (think amulets and rings). You are most likely going to be switching helmets more than you switch cloaks or rings or backpacks etc. so for that reason, accessories like cloaks, backpacks, scarves, rings and amulets go at the bottom of your inventory. (I hope this makes sense so far!)
+
+# Part 4: Weapon Sorting
+
+(Note: For the weapon sorting segment, I am going to be using icons from my other mod "I4 Weapon Icons Overhaul" in the explanations)
+
+To start off with weapon sorting, picture below is (in simple terms) how weapon sorting is done, from the top of your inventory to the bottom.
+
+![KITWikiPic_11](https://github.com/user-attachments/assets/0b368a79-371f-4186-b2db-fad6a9bf26b4)
+
+Now to explain things further, in Skyrim, weapons that are not actually the weapon that they are (eg. a sword is not really a katana) are normally given the closest "Vanilla Skyrim" keyword in order to make perks work for those weapons. So a one handed katana would normally be given the Skyrim "One Handed Sword" keyword to make the one handed katana benefit from the "One Handed Sword" perks.
+
+In this thinking, weapons that act like this we shall call "subtypes". For example a one handed katana would be a "subtype" of a one handed sword (for further explanation, see the picture below).
+
+![KITWikiPic_10](https://github.com/user-attachments/assets/50ce949b-4aa5-4c1c-89c0-8ecc25495bfb)
+
+# Part 5: Potion Sorting
+
+Placeholder
+
+# Part 6: Special Sorting Cases
+
+Placeholder (Note to self: EG. Welkynd stone and torches)
