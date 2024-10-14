@@ -51,3 +51,7 @@ Continuing with armor sorting, now that we understand how different weight class
 
 ![KITWikiPic_8](https://github.com/user-attachments/assets/d28b8dcf-83a1-4444-8fa4-ba81d6510f72)
 ![KITWikiPic_9](https://github.com/user-attachments/assets/f4317c56-0561-402d-9a25-c77e44822040)
+
+Continuing on armor "utility/usage", you might have noticed that in the picture above, shields are above armor like helmets etc. Why is that? This is where "utility/usage" come in. If you are playing a character such as a sword and shield knight for example, you are most likely going to be switching your shield more than lets say... boots for example right? Because shields have a high "usage rate" (for lack of a better word) they are at the very top of your armor inventory.
+
+The opposite is true for armor items like accessories (think amulets and rings). You are most likely going to be switching helmets more than you switch cloaks or rings or backpacks etc. so for that reason, accessories like cloaks, backpacks, scarves, rings and amulets go at the bottom of your inventory. (I hope this makes sense so far!)
